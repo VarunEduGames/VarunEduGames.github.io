@@ -1,61 +1,203 @@
-﻿Set	Chronological position	Event	Topic	Explanation
-Set 01	1	The Great Pyramid of Giza is completed	Ancient Egypt	The Great Pyramid was built thousands of years before the ancient Olympics. The Roman Republic came later.
-Set 01	2	The first recorded Olympic Games are held in ancient Greece	Sport	The Great Pyramid was built thousands of years before the ancient Olympics. The Roman Republic came later.
-Set 01	3	The Roman Republic is established	Politics	The Great Pyramid was built thousands of years before the ancient Olympics. The Roman Republic came later.
-Set 02	1	The printing press is developed in Europe	Invention	The European printing press came before Columbus's voyage, while Shakespeare's First Folio was published in the 17th century.
-Set 02	2	Christopher Columbus reaches the Americas	Exploration	The European printing press came before Columbus's voyage, while Shakespeare's First Folio was published in the 17th century.
-Set 02	3	The First Folio of Shakespeare's plays is published	Literature	The European printing press came before Columbus's voyage, while Shakespeare's First Folio was published in the 17th century.
-Set 03	1	Isaac Newton publishes Principia Mathematica	Science	Newton's major work appeared in 1687, before the American Declaration in 1776 and the French Revolution in 1789.
-Set 03	2	The American Declaration of Independence is adopted	Politics	Newton's major work appeared in 1687, before the American Declaration in 1776 and the French Revolution in 1789.
-Set 03	3	The French Revolution begins	Revolution	Newton's major work appeared in 1687, before the American Declaration in 1776 and the French Revolution in 1789.
-Set 04	1	Alexander Graham Bell patents the telephone	Invention	The telephone patent came first, followed by the Wright brothers' flight in 1903 and the Titanic disaster in 1912.
-Set 04	2	The Wright brothers make the first successful powered flight	Aviation	The telephone patent came first, followed by the Wright brothers' flight in 1903 and the Titanic disaster in 1912.
-Set 04	3	The Titanic sinks on its maiden voyage	Maritime history	The telephone patent came first, followed by the Wright brothers' flight in 1903 and the Titanic disaster in 1912.
-Set 05	1	The First World War begins	World history	The First World War began in 1914, the Russian Revolution took place in 1917, and the Second World War began in 1939.
-Set 05	2	The Russian Revolution takes place	Politics	The First World War began in 1914, the Russian Revolution took place in 1917, and the Second World War began in 1939.
-Set 05	3	The Second World War begins	World history	The First World War began in 1914, the Russian Revolution took place in 1917, and the Second World War began in 1939.
-Set 06	1	Alexander Fleming discovers penicillin	Medicine	Penicillin was discovered in 1928, ENIAC was unveiled in 1946, and the DNA double-helix structure was described in 1953.
-Set 06	2	The ENIAC computer is publicly unveiled	Computing	Penicillin was discovered in 1928, ENIAC was unveiled in 1946, and the DNA double-helix structure was described in 1953.
-Set 06	3	The structure of DNA is described	Science	Penicillin was discovered in 1928, ENIAC was unveiled in 1946, and the DNA double-helix structure was described in 1953.
-Set 07	1	The United Nations is founded	World politics	The United Nations was founded in 1945, India became independent in 1947, and Sputnik 1 was launched in 1957.
-Set 07	2	India becomes independent	Indian history	The United Nations was founded in 1945, India became independent in 1947, and Sputnik 1 was launched in 1957.
-Set 07	3	Sputnik 1 is launched into space	Space	The United Nations was founded in 1945, India became independent in 1947, and Sputnik 1 was launched in 1957.
-Set 08	1	Yuri Gagarin becomes the first human in space	Space	Gagarin's flight took place in 1961, the Moon landing in 1969, and Salyut 1 was launched in 1971.
-Set 08	2	Apollo 11 lands the first humans on the Moon	Space	Gagarin's flight took place in 1961, the Moon landing in 1969, and Salyut 1 was launched in 1971.
-Set 08	3	The first space station, Salyut 1, is launched	Space technology	Gagarin's flight took place in 1961, the Moon landing in 1969, and Salyut 1 was launched in 1971.
-Set 09	1	The first email is sent	Technology	The first network email was sent in 1971, the IBM PC arrived in 1981, and the World Wide Web was proposed in 1989.
-Set 09	2	The IBM Personal Computer is introduced	Computing	The first network email was sent in 1971, the IBM PC arrived in 1981, and the World Wide Web was proposed in 1989.
-Set 09	3	Tim Berners-Lee proposes the World Wide Web	Internet	The first network email was sent in 1971, the IBM PC arrived in 1981, and the World Wide Web was proposed in 1989.
-Set 10	1	The Berlin Wall falls	World history	The Berlin Wall fell in 1989, Hubble launched in 1990, and India's Pokhran-II tests took place in 1998.
-Set 10	2	The Hubble Space Telescope is launched	Space science	The Berlin Wall fell in 1989, Hubble launched in 1990, and India's Pokhran-II tests took place in 1998.
-Set 10	3	India conducts the Pokhran-II nuclear tests	Indian history	The Berlin Wall fell in 1989, Hubble launched in 1990, and India's Pokhran-II tests took place in 1998.
-Set 11	1	The Human Genome Project is completed	Genetics	The Human Genome Project was completed in 2003, YouTube launched in 2005, and the first iPhone was released in 2007.
-Set 11	2	YouTube is launched	Technology	The Human Genome Project was completed in 2003, YouTube launched in 2005, and the first iPhone was released in 2007.
-Set 11	3	The first iPhone is released	Invention	The Human Genome Project was completed in 2003, YouTube launched in 2005, and the first iPhone was released in 2007.
-Set 12	1	Chandrayaan-1 is launched	Space	Chandrayaan-1 launched in 2008, Mangalyaan in 2013, and Chandrayaan-3 landed on the Moon in 2023.
-Set 12	2	India's Mangalyaan mission is launched	Space	Chandrayaan-1 launched in 2008, Mangalyaan in 2013, and Chandrayaan-3 landed on the Moon in 2023.
-Set 12	3	Chandrayaan-3 makes a successful Moon landing	Space	Chandrayaan-1 launched in 2008, Mangalyaan in 2013, and Chandrayaan-3 landed on the Moon in 2023.
-Set 13	1	The first image of a black hole is released	Astronomy	The black-hole image was released in 2019, the pandemic was declared in 2020, and Webb's first images were released in 2022.
-Set 13	2	The World Health Organization declares COVID-19 a pandemic	Global health	The black-hole image was released in 2019, the pandemic was declared in 2020, and Webb's first images were released in 2022.
-Set 13	3	The James Webb Space Telescope's first images are released	Space science	The black-hole image was released in 2019, the pandemic was declared in 2020, and Webb's first images were released in 2022.
-Set 14	1	The first practical steam locomotive is built	Transport	The early practical steam locomotive dates to the early 19th century, Darwin's book appeared in 1859, and Bell's telephone patent followed in 1876.
-Set 14	2	Charles Darwin publishes On the Origin of Species	Biology	The early practical steam locomotive dates to the early 19th century, Darwin's book appeared in 1859, and Bell's telephone patent followed in 1876.
-Set 14	3	Alexander Graham Bell patents the telephone	Invention	The early practical steam locomotive dates to the early 19th century, Darwin's book appeared in 1859, and Bell's telephone patent followed in 1876.
-Set 15	1	The Gutenberg Bible is printed	Printing	The Gutenberg Bible was printed around 1455, Copernicus published in 1543, and Galileo's major telescopic observations appeared in 1610.
-Set 15	2	Nicolaus Copernicus publishes his model of the Solar System	Astronomy	The Gutenberg Bible was printed around 1455, Copernicus published in 1543, and Galileo's major telescopic observations appeared in 1610.
-Set 15	3	Galileo publishes observations made with his telescope	Science	The Gutenberg Bible was printed around 1455, Copernicus published in 1543, and Galileo's major telescopic observations appeared in 1610.
-Set 16	1	The first modern Olympic Games are held	Sport	The first modern Olympics were held in 1896, the Wright brothers flew in 1903, and the first non-stop transatlantic flight followed in 1919.
-Set 16	2	The Wright brothers make their first powered flight	Aviation	The first modern Olympics were held in 1896, the Wright brothers flew in 1903, and the first non-stop transatlantic flight followed in 1919.
-Set 16	3	The first non-stop transatlantic flight is completed	Exploration	The first modern Olympics were held in 1896, the Wright brothers flew in 1903, and the first non-stop transatlantic flight followed in 1919.
-Set 17	1	The Constitution of India is adopted	Indian politics	The Constitution was adopted in 1949, came into effect in 1950, and India's first general election was held in 1951–52.
-Set 17	2	India becomes a republic	Indian politics	The Constitution was adopted in 1949, came into effect in 1950, and India's first general election was held in 1951–52.
-Set 17	3	India holds its first general election	Democracy	The Constitution was adopted in 1949, came into effect in 1950, and India's first general election was held in 1951–52.
-Set 18	1	Sputnik 1 is launched	Space	Sputnik 1 launched in 1957, Tereshkova travelled to space in 1963, and Apollo 11 landed on the Moon in 1969.
-Set 18	2	Valentina Tereshkova becomes the first woman in space	Space	Sputnik 1 launched in 1957, Tereshkova travelled to space in 1963, and Apollo 11 landed on the Moon in 1969.
-Set 18	3	Apollo 11 lands the first humans on the Moon	Space	Sputnik 1 launched in 1957, Tereshkova travelled to space in 1963, and Apollo 11 landed on the Moon in 1969.
-Set 19	1	The first successful smallpox vaccine is developed	Medicine	Edward Jenner's smallpox vaccination dates to 1796, the polio vaccine was announced in 1955, and the first human heart transplant took place in 1967.
-Set 19	2	The first polio vaccine is announced	Medicine	Edward Jenner's smallpox vaccination dates to 1796, the polio vaccine was announced in 1955, and the first human heart transplant took place in 1967.
-Set 19	3	The first successful human heart transplant is performed	Medicine	Edward Jenner's smallpox vaccination dates to 1796, the polio vaccine was announced in 1955, and the first human heart transplant took place in 1967.
-Set 20	1	The first photograph is made using a permanent photographic process	Photography	Niepce's early permanent photograph dates to the 1820s, Bell's telephone call was made in 1876, and regular public radio broadcasting began in the 1920s.
-Set 20	2	The first telephone call is made	Communication	Niepce's early permanent photograph dates to the 1820s, Bell's telephone call was made in 1876, and regular public radio broadcasting began in the 1920s.
-Set 20	3	The first public radio broadcast is transmitted	Broadcasting	Niepce's early permanent photograph dates to the 1820s, Bell's telephone call was made in 1876, and regular public radio broadcasting began in the 1920s.
+
+Year	Event	Topic	Explanation
+3100 BCE	Unification of Ancient Egypt	History	Upper and Lower Egypt were united under one ruler, traditionally associated with Narmer, beginning the early dynastic period.
+2600 BCE	Construction of the Great Pyramid of Giza	Architecture	The Great Pyramid was built as a tomb for Pharaoh Khufu and became one of the Seven Wonders of the Ancient World.
+2560 BCE	Great Pyramid of Giza completed	Architecture	The Great Pyramid became the largest stone structure of its time and remained the tallest human-made structure for thousands of years.
+1754 BCE	Code of Hammurabi	Law	King Hammurabi of Babylon established one of the earliest and most complete written collections of laws.
+776 BCE	First recorded Olympic Games	Sports	The ancient Olympic Games were held at Olympia in Greece, traditionally marking the beginning of the recorded Olympic tradition.
+563 BCE	Traditional birth year of Gautama Buddha	Religion and Philosophy	Siddhartha Gautama, later known as the Buddha, was born according to traditional Buddhist chronology.
+551 BCE	Birth of Confucius	Philosophy	Confucius was born in China and later became one of the most influential philosophers in Chinese history.
+490 BCE	Battle of Marathon	History	Athenian soldiers defeated a Persian force near Marathon in Greece.
+480 BCE	Battle of Thermopylae	History	A small Greek force led by King Leonidas resisted the Persian army at the narrow pass of Thermopylae.
+399 BCE	Trial and death of Socrates	Philosophy	The Greek philosopher Socrates was sentenced to death in Athens.
+336 BCE	Alexander becomes king of Macedonia	History	Alexander III became king and began building an empire that would stretch across parts of Europe, Asia and Africa.
+326 BCE	Battle of the Hydaspes	History	Alexander the Great fought King Porus near the Hydaspes River in the Indian subcontinent.
+221 BCE	Unification of China under Qin Shi Huang	History	Qin Shi Huang united several Chinese states and became the first emperor of a unified China.
+214 BCE	Construction of the Great Wall under Qin	Engineering	Major walls were connected and extended under the Qin dynasty to defend against northern invasions.
+206 BCE	Beginning of the Han Dynasty	History	The Han Dynasty began in China and became one of the most influential periods in Chinese history.
+44 BCE	Assassination of Julius Caesar	Politics	Julius Caesar was assassinated by a group of Roman senators on the Ides of March.
+31 BCE	Battle of Actium	History	Octavian defeated the forces of Mark Antony and Cleopatra, leading to the end of the Roman Republic.
+27 BCE	Beginning of the Roman Empire	Politics	Octavian received the title Augustus and became the first Roman emperor.
+1	Traditional beginning of the Common Era	History	The calendar system commonly used today counts years from this point, although the historical dating was established later.
+79	Eruption of Mount Vesuvius	Environment	Mount Vesuvius erupted and buried the Roman towns of Pompeii and Herculaneum.
+105	Paper-making process reported in China	Inventions	Cai Lun is traditionally credited with improving the paper-making process in China.
+476	Fall of the Western Roman Empire	History	The last Western Roman emperor was removed from power, traditionally marking the end of the Western Roman Empire.
+570	Traditional birth year of Prophet Muhammad	History	Prophet Muhammad was born in Mecca, according to traditional Islamic chronology.
+622	Hijra	History	Prophet Muhammad migrated from Mecca to Medina; this event marks the beginning of the Islamic calendar.
+732	Battle of Tours	History	Frankish forces led by Charles Martel defeated an Umayyad army near Tours.
+800	Charlemagne crowned emperor	Politics	Charlemagne was crowned emperor in Rome, strengthening the idea of a renewed Western Roman Empire.
+868	First known dated printed book	Inventions	The Diamond Sutra was printed in China and is the oldest known surviving dated printed book.
+1040s	Movable-type printing developed by Bi Sheng	Inventions	Bi Sheng developed movable type using individual clay characters in China.
+1054	Great Schism	History	The Christian Church divided into the Roman Catholic Church in the West and the Eastern Orthodox Church in the East.
+1066	Battle of Hastings	History	William the Conqueror defeated King Harold II, changing the course of English history.
+1096	Beginning of the First Crusade	History	European Christian forces began a military campaign towards Jerusalem.
+1215	Magna Carta signed	Politics	King John of England agreed to the Magna Carta, an important document in the development of constitutional government.
+1271	Marco Polo begins his journey to Asia	Exploration	Marco Polo travelled from Europe towards Asia, later describing his experiences in a famous account.
+1347	Beginning of the Black Death in Europe	Medicine and History	The plague spread across Europe, causing enormous loss of life and major social changes.
+1405	Zheng He's first major voyage	Exploration	Chinese admiral Zheng He began the first of his major naval expeditions across the Indian Ocean.
+1439	Gutenberg's printing press development	Inventions	Johannes Gutenberg developed movable-type printing technology in Europe, transforming the spread of information.
+1453	Fall of Constantinople	History	Ottoman forces captured Constantinople, bringing the Byzantine Empire to an end.
+1492	Christopher Columbus reaches the Americas	Exploration	Columbus's voyage across the Atlantic brought sustained contact between Europe and the Americas.
+1498	Vasco da Gama reaches India by sea	Exploration	Vasco da Gama arrived at Calicut, opening a direct sea route between Europe and India.
+1517	Beginning of the Protestant Reformation	Religion	Martin Luther's challenge to Church practices helped begin the Protestant Reformation in Europe.
+1543	Copernicus publishes heliocentric theory	Astronomy	Nicolaus Copernicus published a work arguing that Earth and other planets orbit the Sun.
+1582	Introduction of the Gregorian calendar	Science and Society	Pope Gregory XIII introduced a revised calendar that is now widely used around the world.
+1600	Battle of Sekigahara	History	Tokugawa Ieyasu's victory helped establish the Tokugawa shogunate in Japan.
+1609	Galileo's astronomical observations	Astronomy	Galileo used an improved telescope to observe the Moon, Jupiter's moons and other celestial objects.
+1610	Galileo publishes Sidereus Nuncius	Astronomy	Galileo published observations that changed how people understood the heavens.
+1620	Mayflower voyage	Exploration	The Mayflower carried English settlers to North America, where they established the Plymouth Colony.
+1642	Beginning of the English Civil War	Politics	Conflict began between supporters of King Charles I and Parliament.
+1687	Newton publishes Principia	Science	Isaac Newton published his laws of motion and universal gravitation.
+1712	Newcomen steam engine	Inventions	Thomas Newcomen developed an early practical steam engine used to pump water from mines.
+1752	Franklin's kite experiment	Science	Benjamin Franklin conducted his famous experiment investigating the electrical nature of lightning.
+1760	Beginning of the Industrial Revolution	Technology and History	New machines and factory production began transforming industries, first in Britain.
+1764	Spinning Jenny invented	Inventions	James Hargreaves developed a spinning machine that increased the amount of yarn a worker could produce.
+1769	Watt's improved steam engine	Inventions	James Watt patented improvements that made steam engines more efficient and useful.
+1770	First ascent of Mont Blanc	Exploration	Mont Blanc became a major destination for European mountaineering after early attempts to reach its summit.
+1776	American Declaration of Independence	Politics	The thirteen American colonies declared independence from British rule.
+1783	First successful hot-air balloon flight	Technology	The Montgolfier brothers demonstrated a manned hot-air balloon flight in France.
+1789	French Revolution begins	Politics	The French Revolution began, challenging the monarchy and transforming European politics.
+1796	First smallpox vaccination	Medicine	Edward Jenner carried out an experiment that helped establish vaccination as a way to prevent smallpox.
+1804	First successful steam locomotive	Inventions	Richard Trevithick demonstrated a steam locomotive that ran on rails.
+1804	Napoleon crowned emperor	Politics	Napoleon Bonaparte crowned himself Emperor of the French.
+1807	First successful commercial steamboat	Inventions	Robert Fulton demonstrated a commercially successful steamboat service on the Hudson River.
+1815	Battle of Waterloo	History	European forces defeated Napoleon, ending his rule after his return from exile.
+1825	First public railway using steam locomotives	Transport	The Stockton and Darlington Railway opened in England, helping launch the railway age.
+1829	Stephenson's Rocket	Inventions	George Stephenson's locomotive won a railway competition and became an important milestone in steam railway development.
+1831	Discovery of electromagnetic induction	Science	Michael Faraday discovered electromagnetic induction, a principle behind electric generators.
+1837	First electric telegraph demonstration	Communication	Samuel Morse developed an electric telegraph system that transformed long-distance communication.
+1844	First successful telegraph message	Communication	Samuel Morse sent the message "What hath God wrought?" between Washington and Baltimore.
+1848	Gold discovered in California	History and Economy	The discovery of gold triggered a major migration to California.
+1851	Great Exhibition opens	Culture and Technology	The Great Exhibition in London showcased inventions, machinery and products from around the world.
+1854	Florence Nightingale works in the Crimean War	Medicine	Florence Nightingale improved nursing practices and hospital conditions during the Crimean War.
+1856	Discovery of the first dinosaur fossil recognised as such	Palaeontology	The discovery and study of Megalosaurus helped establish the scientific study of dinosaurs.
+1859	Darwin publishes On the Origin of Species	Science	Charles Darwin presented his theory of evolution by natural selection.
+1861	Beginning of the American Civil War	Politics	Conflict began between the Union and Confederate states over issues including slavery and federal authority.
+1863	Emancipation Proclamation	Politics	Abraham Lincoln issued a proclamation declaring enslaved people in areas in rebellion to be free.
+1865	End of the American Civil War	History	The Confederacy surrendered, bringing the major fighting of the American Civil War to an end.
+1868	Meiji Restoration in Japan	Politics	Japan began major political and social reforms that transformed it into a modern state.
+1869	Suez Canal opens	Engineering	The Suez Canal opened in Egypt, creating a shorter sea route between Europe and Asia.
+1876	First successful telephone patent	Communication	Alexander Graham Bell received a patent for a telephone that transformed communication.
+1879	First practical incandescent light bulb development	Inventions	Thomas Edison and other inventors developed practical incandescent lighting systems.
+1885	First practical automobile	Transport	Karl Benz built and patented a practical petrol-powered automobile.
+1888	First commercial film camera system	Technology	George Eastman introduced the Kodak camera, helping make photography more accessible.
+1895	Discovery of X-rays	Science	Wilhelm Röntgen discovered X-rays, which became important in medical imaging.
+1896	First modern Olympic Games	Sports	The first modern Olympic Games were held in Athens, Greece.
+1896	Battle of Adwa	History	Ethiopian forces defeated an Italian army, preserving Ethiopia's independence.
+1901	First Nobel Prizes awarded	Science and Culture	The first Nobel Prizes were awarded in Stockholm and Oslo.
+1903	First powered aeroplane flight	Aviation	The Wright brothers completed the first controlled, sustained flight of a powered aircraft.
+1905	Einstein publishes special relativity	Science	Albert Einstein introduced his special theory of relativity, changing modern physics.
+1908	Model T automobile introduced	Transport	Ford introduced the Model T, helping make cars more affordable and widely available.
+1911	Rutherford's nuclear atom	Science	Ernest Rutherford's experiments revealed that atoms contain a small, dense nucleus.
+1912	Sinking of the Titanic	History	The passenger liner Titanic struck an iceberg and sank during its maiden voyage.
+1913	First crossword puzzle published	Games	The first modern crossword puzzle appeared in the New York World newspaper.
+1914	Beginning of World War I	History	War broke out in Europe and soon involved countries from across the world.
+1917	Russian Revolution	Politics	The Russian monarchy was overthrown and revolutionary movements transformed the country.
+1918	End of World War I	History	The armistice brought the fighting of World War I to an end.
+1920	First regular commercial radio broadcasts	Communication	Commercial radio broadcasting began reaching larger audiences in the United States.
+1921	Discovery of insulin	Medicine	Researchers in Canada isolated insulin, leading to a major advance in diabetes treatment.
+1924	First Winter Olympic Games	Sports	The first Winter Olympic Games were held in Chamonix, France.
+1927	First feature-length motion picture with synchronised dialogue	Film	The Jazz Singer helped popularise sound films.
+1928	Discovery of penicillin	Medicine	Alexander Fleming discovered penicillin, which later became one of the world's most important antibiotics.
+1928	First successful television transmission demonstration	Technology	John Logie Baird demonstrated a working television system.
+1930	Discovery of Pluto	Astronomy	Astronomer Clyde Tombaugh discovered Pluto, then classified as the ninth planet.
+1930	First FIFA World Cup	Sports	Uruguay hosted and won the first FIFA World Cup.
+1931	Empire State Building opens	Engineering	The Empire State Building opened in New York City and became a famous skyscraper.
+1932	First successful nuclear fission experiment precursor	Science	John Cockcroft and Ernest Walton split atomic nuclei using an artificially accelerated particle beam.
+1936	Berlin Olympic Games	Sports	The Summer Olympics were held in Berlin, Germany.
+1937	First successful helicopter flight	Transport	The VS-300 helicopter, developed by Igor Sikorsky, made its first flight.
+1939	Beginning of World War II	History	Germany invaded Poland, beginning World War II in Europe.
+1945	United Nations founded	Politics	The United Nations was established after World War II to promote international cooperation and peace.
+1945	First atomic bombs used in war	Science and History	Atomic bombs were dropped on Hiroshima and Nagasaki, changing warfare and international politics.
+1947	India gains independence	Politics	India became independent from British rule on 15 August.
+1947	First successful transistor demonstrated	Technology	Scientists at Bell Laboratories demonstrated the transistor, a key building block of modern electronics.
+1948	Universal Declaration of Human Rights adopted	Human Rights	The United Nations adopted a declaration setting out fundamental human rights.
+1948	First modern Olympic Games after World War II	Sports	The Summer Olympics returned in London after the war.
+1953	Discovery of the structure of DNA	Science	James Watson and Francis Crick described the double-helix structure of DNA, building on crucial work by Rosalind Franklin and Maurice Wilkins.
+1953	First successful ascent of Mount Everest	Exploration	Edmund Hillary and Tenzing Norgay reached the summit of Mount Everest.
+1954	First successful kidney transplant	Medicine	A team led by Joseph Murray performed a successful kidney transplant between identical twins.
+1955	Beginning of the Montgomery Bus Boycott	Civil Rights	African Americans in Montgomery, Alabama, began a major protest against racial segregation on buses.
+1957	Launch of Sputnik 1	Space	Soviet Union launched Sputnik 1, the first artificial satellite to orbit Earth.
+1958	NASA established	Space	The United States established NASA to lead its civilian space exploration and research programmes.
+1959	First photographs of the far side of the Moon	Space	The Soviet Luna 3 spacecraft sent back the first images of the Moon's far side.
+1960	First successful laser demonstrated	Technology	Theodore Maiman demonstrated the first working laser.
+1961	First human in space	Space	Yuri Gagarin became the first human to travel into space and orbit Earth.
+1961	First woman in space	Space	Valentina Tereshkova later became the first woman in space in 1963.
+1962	Telstar 1 launched	Communication	Telstar 1 helped demonstrate the possibility of live television and telephone communication across the Atlantic.
+1963	Martin Luther King Jr. delivers I Have a Dream speech	Civil Rights	Martin Luther King Jr. delivered his famous speech during the March on Washington.
+1964	Tokyo Summer Olympics	Sports	Tokyo hosted the first Olympic Games held in Asia.
+1965	First spacewalk	Space	Soviet cosmonaut Alexei Leonov became the first person to walk in space.
+1966	First soft landing on the Moon	Space	The Soviet Luna 9 spacecraft achieved the first successful soft landing on the Moon.
+1967	First human heart transplant	Medicine	Surgeon Christiaan Barnard performed the world's first human-to-human heart transplant.
+1968	Apollo 8 orbits the Moon	Space	Apollo 8 became the first crewed spacecraft to orbit the Moon.
+1969	First human landing on the Moon	Space	Apollo 11 astronauts Neil Armstrong and Buzz Aldrin walked on the Moon.
+1969	ARPANET sends its first message	Technology	The early computer network ARPANET sent its first message, helping lay the foundations of the internet.
+1970	Earth Day first celebrated	Environment	The first Earth Day was observed, raising awareness about environmental protection.
+1971	First email sent	Communication	Ray Tomlinson sent an early network email and popularised the use of the @ symbol in email addresses.
+1972	First video game console released	Gaming	The Magnavox Odyssey became the first commercial home video game console.
+1972	First successful CT scan	Medicine	Computed tomography began transforming medical diagnosis by producing detailed images of the body.
+1973	First mobile phone call	Communication	Martin Cooper made the first handheld mobile phone call using a prototype Motorola device.
+1974	Discovery of Lucy fossil	Palaeontology	The famous Australopithecus afarensis fossil known as Lucy was discovered in Ethiopia.
+1975	Microsoft founded	Technology	Bill Gates and Paul Allen founded Microsoft, which became a major software company.
+1976	Apple Computer founded	Technology	Steve Jobs, Steve Wozniak and Ronald Wayne founded Apple Computer.
+1977	First Star Wars film released	Film	The original Star Wars film premiered and became a major influence on popular culture.
+1977	Voyager 1 launched	Space	NASA launched Voyager 1 to explore the outer planets and eventually interstellar space.
+1978	First test-tube baby born	Medicine	Louise Brown became the world's first baby born through successful in-vitro fertilisation.
+1979	First successful space station occupied	Space	The Soviet Salyut 6 space station hosted long-duration crews.
+1980	First ascent of Mount Everest without bottled oxygen	Exploration	Reinhold Messner and Peter Habeler achieved a major mountaineering milestone in 1978; this entry is not used as a separate event.
+1981	First Space Shuttle flight	Space	Columbia became the first space shuttle to fly into orbit.
+1982	Compact disc introduced commercially	Technology	Compact discs began transforming music storage and playback.
+1983	Internet adopts TCP/IP	Technology	ARPANET adopted TCP/IP, a major step in the development of the modern internet.
+1984	First woman to walk in space	Space	Soviet cosmonaut Svetlana Savitskaya became the first woman to perform a spacewalk.
+1985	Discovery of the ozone hole	Environment	Scientists reported the severe seasonal thinning of the ozone layer over Antarctica.
+1986	Chernobyl nuclear disaster	Environment and History	A reactor explosion at the Chernobyl nuclear power plant caused a major nuclear accident.
+1986	First flight of the Mir space station	Space	The Soviet Union launched the core module of the Mir space station.
+1988	First transatlantic fibre-optic cable	Communication	The TAT-8 cable helped expand high-capacity digital communication between continents.
+1989	Fall of the Berlin Wall	Politics	The opening of the Berlin Wall became a powerful symbol of the end of the Cold War division of Europe.
+1990	Hubble Space Telescope launched	Space	NASA launched the Hubble Space Telescope, enabling detailed observations of the universe.
+1991	World Wide Web made publicly available	Technology	The World Wide Web became publicly accessible, changing how people shared information.
+1991	Dissolution of the Soviet Union	Politics	The Soviet Union broke apart into independent countries.
+1992	Barcelona Summer Olympics	Sports	The Olympic Games were held in Barcelona, Spain.
+1994	First FIFA Women's World Cup	Sports	The first official FIFA Women's World Cup was held in China.
+1995	Java programming language released	Technology	Sun Microsystems released Java, which became widely used in software development.
+1996	First exoplanet found orbiting a Sun-like star	Space	Scientists announced the discovery of 51 Pegasi b, the first confirmed planet orbiting a Sun-like star.
+1997	First cloned mammal from an adult cell announced	Science	The birth of Dolly the sheep demonstrated that an adult cell could be used to clone a mammal.
+1998	International Space Station project begins	Space	The first module of the International Space Station was launched, beginning its assembly in orbit.
+1999	Euro introduced as an accounting currency	Economics	The euro began being used for electronic payments and financial transactions in participating European countries.
+2000	First crew arrives at the International Space Station	Space	The first long-duration crew began living aboard the International Space Station.
+2001	Wikipedia launched	Technology	Wikipedia began as a free online encyclopaedia that people around the world could edit.
+2001	First successful landing on an asteroid	Space	NASA's NEAR Shoemaker spacecraft landed on asteroid Eros.
+2003	Human Genome Project completed	Science	Researchers announced the completion of the Human Genome Project, mapping most of the human genome.
+2003	First Chinese human spaceflight	Space	Yang Liwei became China's first astronaut in space aboard Shenzhou 5.
+2004	Facebook launched	Technology	Facebook began as a social networking service at Harvard University.
+2004	Spirit and Opportunity rovers land on Mars	Space	NASA's twin rovers began exploring the Martian surface.
+2005	YouTube launched	Technology	YouTube began as a video-sharing platform that changed online media.
+2006	Pluto reclassified as a dwarf planet	Astronomy	The International Astronomical Union reclassified Pluto as a dwarf planet.
+2007	First iPhone released	Technology	Apple introduced the iPhone, combining a mobile phone, music player and internet device.
+2008	First Android phone released	Technology	The HTC Dream became the first commercially available Android smartphone.
+2008	Beijing Summer Olympics	Sports	China hosted the Summer Olympic Games in Beijing.
+2010	First iPad released	Technology	Apple introduced the iPad, helping popularise modern tablet computers.
+2010	Deepwater Horizon oil spill	Environment	An explosion on an offshore drilling rig caused a major oil spill in the Gulf of Mexico.
+2011	Discovery of the Higgs boson announced	Science	Scientists at CERN announced evidence of a particle consistent with the Higgs boson.
+2012	Curiosity rover lands on Mars	Space	NASA's Curiosity rover landed in Gale Crater to study the Martian environment.
+2012	London Summer Olympics	Sports	The Summer Olympic Games were held in London.
+2013	India's Mars Orbiter Mission launched	Space	India launched Mangalyaan, its first interplanetary mission.
+2014	First landing of a spacecraft on a comet	Space	ESA's Philae lander reached comet 67P, marking the first successful landing on a comet.
+2015	Paris Climate Agreement adopted	Environment	Countries adopted an international agreement to limit global warming.
+2015	First gravitational waves detected	Science	LIGO detected gravitational waves, confirming a major prediction of Einstein's theory of relativity.
+2016	AlphaGo defeats Lee Sedol	Technology and Games	Google DeepMind's AlphaGo defeated Go champion Lee Sedol in a landmark artificial intelligence match.
+2016	First reusable orbital-class rocket booster landing	Space	SpaceX successfully landed an orbital-class rocket booster after a mission.
+2017	First detection of a neutron-star merger	Space	Scientists observed gravitational waves and light from colliding neutron stars.
+2018	First image of a black hole released	Space	The Event Horizon Telescope collaboration released the first image of a black hole's shadow.
+2019	First image of a black hole's shadow	Space	The image of the supermassive black hole in galaxy M87 became a landmark in astronomy.
+2020	First COVID-19 vaccines authorised	Medicine	The first vaccines against COVID-19 received authorisation for public use.
+2021	Ingenuity helicopter flies on Mars	Space	NASA's Ingenuity became the first powered aircraft to fly on another planet.
+2021	James Webb Space Telescope launched	Space	NASA and its partners launched the James Webb Space Telescope to study the early universe and distant worlds.
+2022	First image of Sagittarius A* released	Space	Astronomers released the first image of the supermassive black hole at the centre of the Milky Way.
+2022	Artemis I mission launched	Space	NASA launched an uncrewed mission around the Moon, testing systems for future human exploration.
+2023	Chandrayaan-3 lands near the Moon's south polar region	Space	India became the first country to achieve a successful landing near the lunar south polar region.
+2023	Aditya-L1 launched	Space	India launched its first space-based solar observatory mission.
+2024	Odysseus lands on the Moon	Space	The United States achieved its first lunar landing by a private company-supported spacecraft.
+2024	Paris Summer Olympics	Sports	Paris hosted the Summer Olympic Games for the third time.
+2024	First commercial spacewalk	Space	A private astronaut crew carried out the first commercial spacewalk.
+
