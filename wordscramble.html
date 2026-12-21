@@ -90,12 +90,6 @@
             -webkit-text-fill-color: transparent;
         }
 
-        .options-group {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
         .button-group {
             display: flex;
             flex-direction: column;
@@ -129,39 +123,15 @@
         body.dark-mode #next-word-button {
             background: linear-gradient(45deg, #63b3ed, #4299e1);
         }
-
-        #show-options-button {
+        #show-hint-button,
+        #show-answer-button {
             background: linear-gradient(45deg, #9955e1, #a6a8ff);
             width: 50%;
         }
-        
-        body.dark-mode #show-options-button {
+
+        body.dark-mode #show-hint-button,
+        body.dark-mode #show-answer-button {
             background: linear-gradient(45deg, #a6a8ff, #9955e1);
-        }
-
-        .option-button {
-            background: linear-gradient(45deg, #38a169, #48bb78);
-        }
-        
-        body.dark-mode .option-button {
-            background: linear-gradient(45deg, #48bb78, #38a169);
-        }
-
-        /* New CSS classes for color feedback */
-        .option-button.correct-guess {
-            background: #48bb78; /* Solid green for correct answer */
-            box-shadow: 0 0 10px #48bb78;
-        }
-
-        .option-button.incorrect-guess {
-            background: #e53e3e; /* Solid red for incorrect guess */
-            box-shadow: 0 0 10px #e53e3e;
-        }
-
-        .option-button.correct-highlight {
-            background: #f6e05e; /* Solid yellow for correct highlight */
-            box-shadow: 0 0 10px #f6e05e;
-            color: #333;
         }
 
         .level-button {
@@ -174,7 +144,7 @@
         }
 
         #score-display {
-            font-size: 1.5rem;
+            font-size: 0.25rem;
             font-weight: bold;
             color: #4a5568;
             transition: color 0.5s ease;
@@ -233,11 +203,9 @@
             #scrambled-word {
                 font-size: 2rem;
             }
-            .options-group {
-                grid-template-columns: 1fr;
-            }
             #next-word-button,
-            #show-options-button {
+            #show-hint-button,
+            #show-answer-button {
                 width: 100%;
             }
         }
@@ -250,7 +218,7 @@
     
     <div id="start-screen">
         <h1>Word Scramble I</h1>
-        <div id="message-box">Choose a difficulty level to begin.</div>
+        <div id="start-message">Choose a difficulty level to begin.</div>
         <div class="button-group">
             <button id="beginner-button" class="level-button">Beginner</button>
             <button id="intermediate-button" class="level-button">Intermediate</button>
@@ -262,13 +230,8 @@
         <div id="scrambled-word"></div>
         <div id="message-box"></div>
         <div class="button-group">
-            <button id="show-options-button">Show Options</button>
-        </div>
-        <div class="options-group hidden">
-            <button class="option-button"></button>
-            <button class="option-button"></button>
-            <button class="option-button"></button>
-            <button class="option-button"></button>
+            <button id="show-hint-button">Show Hint</button>
+            <button id="show-answer-button">Show Answer</button>
         </div>
         <div class="button-group">
             <div id="next-word-message" style="display: none; font-size: 1.2rem; font-weight: bold;"></div>
@@ -301,10 +264,9 @@
     const nextWordButton = document.getElementById("next-word-button");
     const nextWordMessage = document.getElementById("next-word-message");
     const scoreDisplay = document.getElementById("score-display");
-    const messageBox = document.getElementById("message-box");
-    const optionsGroup = document.querySelector(".options-group");
-    const optionButtons = document.querySelectorAll(".option-button");
-    const showOptionsButton = document.getElementById("show-options-button");
+    const messageBox = document.querySelector("#game-screen #message-box");
+    const showHintButton = document.getElementById("show-hint-button");
+    const showAnswerButton = document.getElementById("show-answer-button");
     const themeToggle = document.getElementById("theme-toggle");
 
     // Function to shuffle an array
@@ -316,94 +278,57 @@
         return array;
     }
 
-    // Function to get a new word and set up the options
+    // Function to get a new word.
     function getNewWord() {
-        // Pick a random word from the selected list
         const randomIndex = Math.floor(Math.random() * selectedWordList.length);
         currentWord = selectedWordList[randomIndex];
 
-        // Scramble the word
-        const scrambled = currentWord.split('').sort(() => 0.5 - Math.random()).join('');
+        // Scramble the word and ensure it is not displayed in its original order.
+        let scrambled = currentWord;
+        if (currentWord.length > 1) {
+            while (scrambled === currentWord) {
+                scrambled = shuffleArray(currentWord.split('')).join('');
+            }
+        }
         scrambledWordDisplay.textContent = scrambled.toUpperCase();
 
-        // Find three other words for options
-        const otherWords = selectedWordList.filter(word => word !== currentWord);
-        const randomOptions = shuffleArray(otherWords).slice(0, 3);
-        const allOptions = shuffleArray([...randomOptions, currentWord]);
-
-        // Set the text for each option button and re-enable them
-        optionButtons.forEach((button, index) => {
-            button.textContent = allOptions[index];
-            button.disabled = false;
-            button.classList.remove('correct-guess', 'incorrect-guess', 'correct-highlight'); // Reset classes
-        });
-
-        // Hide options and show the "Show Options" button
-        optionsGroup.classList.add('hidden');
-        showOptionsButton.classList.remove('hidden');
-        showOptionsButton.style.display = 'block';
-
+        showHintButton.disabled = false;
+        showAnswerButton.disabled = false;
         nextWordButton.style.display = 'none';
         nextWordMessage.style.display = 'none';
 
-        messageBox.textContent = "Guess the word! Click below to see your options.";
+        messageBox.textContent = "Unscramble the letters.";
         messageBox.style.color = document.body.classList.contains('dark-mode') ? "#d1d5db" : "#333";
     }
 
-    // Function to reveal the options
-    function showOptions() {
-        optionsGroup.classList.remove('hidden');
-        showOptionsButton.style.display = 'none';
-        messageBox.textContent = "Choose an option below.";
+    // Show two randomly selected letters and mask all remaining letters.
+    function showHint() {
+        if (!currentWord) return;
+        const positions = shuffleArray(
+            Array.from({ length: currentWord.length }, (_, index) => index)
+        ).slice(0, 2);
+
+        const visiblePositions = new Set(positions);
+        const hint = currentWord
+            .split('')
+            .map((letter, index) => visiblePositions.has(index) ? letter : '*')
+            .join('');
+
+        messageBox.textContent = "Hint: " + hint.toUpperCase();
         messageBox.style.color = document.body.classList.contains('dark-mode') ? "#d1d5db" : "#333";
     }
 
-    // Function to check the user's guess
-    function checkGuess(event) {
-        if (event.target.disabled) return;
-
-        const userGuess = event.target.textContent;
-        const clickedButton = event.target;
-
-        // Hide the "Show Options" button after a guess is made
-        showOptionsButton.style.display = 'none';
-
-        if (userGuess === currentWord) {
-            score++;
-            scoreDisplay.textContent = "Score: " + score;
-            messageBox.textContent = "Correct!";
-            messageBox.style.color = "#38a169";
-
-            clickedButton.classList.add('correct-guess');
-            optionButtons.forEach(button => button.disabled = true);
-
-            // Show the "Correct Answer" message and the next button
-            nextWordMessage.textContent = "Correct Answer";
-            nextWordMessage.style.color = "#38a169";
-            nextWordMessage.style.display = 'block';
-            nextWordButton.style.display = 'block';
-
-        } else {
-            messageBox.textContent = ``; // Clear the "Try Again" message
-            messageBox.style.color = "#e53e3e";
-
-            // Highlight the incorrect guess in red
-            clickedButton.classList.add('incorrect-guess');
-
-            // Highlight the correct answer in yellow
-            optionButtons.forEach(button => {
-                if (button.textContent === currentWord) {
-                    button.classList.add('correct-highlight');
-                }
-                button.disabled = true; // Disable all buttons
-            });
-
-            // Show the "Incorrect Answer" message and the next button
-            nextWordMessage.textContent = "Incorrect Answer";
-            nextWordMessage.style.color = "#e53e3e";
-            nextWordMessage.style.display = 'block';
-            nextWordButton.style.display = 'block';
-        }
+    // Reveal the complete correct answer.
+    function showAnswer() {
+        if (!currentWord) return;
+        messageBox.textContent = "Answer: " + currentWord.toUpperCase();
+        messageBox.style.color = document.body.classList.contains('dark-mode') ? "#d1d5db" : "#333";
+        showHintButton.disabled = true;
+        showAnswerButton.disabled = true;
+        nextWordMessage.textContent = "Answer revealed";
+        nextWordMessage.style.color = "#4299e1";
+        nextWordMessage.style.display = 'block';
+        nextWordButton.style.display = 'block';
     }
 
     // Function to start the game with a selected difficulty
@@ -435,9 +360,9 @@
     // Event listeners
     beginnerButton.addEventListener("click", () => selectDifficulty("beginner"));
     intermediateButton.addEventListener("click", () => selectDifficulty("intermediate"));
-    optionsGroup.addEventListener("click", checkGuess);
     nextWordButton.addEventListener("click", getNewWord);
-    showOptionsButton.addEventListener("click", showOptions);
+    showHintButton.addEventListener("click", showHint);
+    showAnswerButton.addEventListener("click", showAnswer);
     themeToggle.addEventListener("click", toggleTheme);
 </script>
 
