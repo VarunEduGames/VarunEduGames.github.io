@@ -719,13 +719,9 @@ function goHome() {
 
     const loading = document.getElementById("gameLoading");
 
-    if (frame.src !== HOME_URL) {
+    loading.classList.remove("hidden");
 
-        loading.classList.remove("hidden");
-
-        frame.src = HOME_URL;
-
-    }
+    frame.src = "https://varunedugames.github.io/index2.html";
 
 }
 
