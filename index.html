@@ -1,0 +1,1163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Classroom Games & Scoreboard</title>
+
+<style>
+
+:root {
+    --bg: #101827;
+    --panel: #18263a;
+    --card: #253850;
+    --text: #ffffff;
+    --red: #dc5252;
+    --green: #20a16b;
+    --blue: #3979cf;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+}
+
+/* HEADER */
+
+.header {
+    height: 46px;
+    min-height: 46px;
+    background: #111d2d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    border-bottom: 1px solid #34445a;
+}
+
+.home-btn {
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.home-btn:hover {
+    background: #5594e8;
+}
+
+.header-subtitle {
+    font-size: 11px;
+    color: #9eafc4;
+    letter-spacing: 1px;
+}
+
+/* MAIN LAYOUT */
+
+.main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 85% 15%;
+}
+
+/* GAME AREA */
+
+.game-area {
+    position: relative;
+    min-width: 0;
+    height: 100%;
+    background: white;
+    border-right: 2px solid #34445a;
+}
+
+.game-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+    background: white;
+}
+
+.game-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f6fa;
+    color: #52647a;
+    font-size: 16px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.game-loading.hidden {
+    display: none;
+}
+
+/* SCOREBOARD */
+
+.scoreboard {
+    background: var(--panel);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    padding: 8px 7px;
+}
+
+.score-heading {
+    text-align: center;
+    font-size: clamp(10px, 1.05vw, 15px);
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 7px 0 10px;
+    border-bottom: 1px solid #34465e;
+    flex-shrink: 0;
+}
+
+/* TEAM CONTAINER */
+
+.teams-container {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px 1px;
+}
+
+.teams-container.fit-six {
+    overflow-y: hidden;
+}
+
+.team-card {
+    background: var(--card);
+    border-radius: 7px;
+    padding: clamp(3px, 0.65vh, 7px) 4px;
+    text-align: center;
+    border: 1px solid #3b506c;
+    min-width: 0;
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+}
+
+.teams-container:not(.fit-six) .team-card {
+    flex: 0 0 auto;
+    min-height: 65px;
+}
+
+/* TEAM NAME AND DELETE */
+
+.team-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-width: 0;
+}
+
+.team-name {
+    flex: 1;
+    min-width: 0;
+    font-size: clamp(9px, 1vw, 14px);
+    font-weight: 800;
+    color: #f1f5fb;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    padding: 3px 1px;
+    border-radius: 4px;
+    user-select: none;
+    text-align: center;
+}
+
+.team-name:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.delete-team-btn {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(220,82,82,0.18);
+    color: #ff8585;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.delete-team-btn:hover {
+    background: var(--red);
+    color: white;
+}
+
+.team-name-input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    background: white;
+    color: #172438;
+    border: 2px solid #5594e8;
+    border-radius: 4px;
+    padding: 4px 2px;
+    text-align: center;
+    font-family: inherit;
+    font-size: clamp(10px, 1vw, 14px);
+    font-weight: 800;
+    outline: none;
+}
+
+/* SCORE CONTROLS */
+
+.team-controls {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr 1fr;
+    gap: 3px;
+    align-items: stretch;
+}
+
+.score-btn {
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: clamp(10px, 1.05vw, 16px);
+    font-weight: 800;
+    min-width: 0;
+    min-height: clamp(25px, 4vh, 38px);
+    cursor: pointer;
+    transition: filter 0.15s, transform 0.1s;
+}
+
+.score-btn:hover {
+    filter: brightness(1.15);
+}
+
+.score-btn:active {
+    transform: scale(0.94);
+}
+
+.minus {
+    background: var(--red);
+}
+
+.plus {
+    background: var(--green);
+}
+
+.score-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fa;
+    color: #172438;
+    border-radius: 5px;
+    font-size: clamp(13px, 1.6vw, 23px);
+    font-weight: 900;
+    min-width: 0;
+    min-height: clamp(25px, 4vh, 38px);
+    overflow: hidden;
+}
+
+/* BOTTOM CONTROLS */
+
+.bottom-controls {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 7px;
+    border-top: 1px solid #34465e;
+}
+
+/* ADD AND RESET SIDE BY SIDE */
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+.add-team-btn,
+.reset-btn {
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 2px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: clamp(9px, 0.95vw, 14px);
+}
+
+.add-team-btn {
+    background: var(--blue);
+    color: white;
+}
+
+.add-team-btn:hover {
+    background: #4d8ce0;
+}
+
+.reset-btn {
+    background: #3a4657;
+    color: #e8edf5;
+    border: 1px solid #526176;
+}
+
+.reset-btn:hover {
+    background: #526176;
+}
+
+/* INSTRUCTION */
+
+.edit-instruction {
+    text-align: center;
+    font-size: clamp(8px, 0.75vw, 10px);
+    color: #aab8ca;
+    letter-spacing: 0.2px;
+    padding: 2px 0 3px;
+}
+
+/* CONFIRMATION MODAL */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+    background: white;
+    color: #1c293b;
+    padding: 25px;
+    border-radius: 12px;
+    width: min(360px, 90vw);
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.modal h2 {
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.modal p {
+    color: #5d6878;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #e9edf2;
+    color: #263448;
+}
+
+.confirm-btn {
+    background: var(--red);
+    color: white;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 0 6px;
+    }
+
+    .home-btn {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .header-subtitle {
+        font-size: 9px;
+    }
+
+    .scoreboard {
+        padding: 5px 3px;
+    }
+
+    .team-card {
+        padding: 3px 2px;
+    }
+
+    .team-controls {
+        gap: 2px;
+    }
+
+    .delete-team-btn {
+        width: 16px;
+        height: 16px;
+        font-size: 12px;
+    }
+
+    .add-team-btn,
+    .reset-btn {
+        padding: 7px 1px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <button class="home-btn" onclick="goHome()">
+            ◀ BACK HOME
+        </button>
+
+        <div class="header-subtitle">
+            TEAM CHALLENGE & SCOREBOARD
+        </div>
+
+    </header>
+
+
+    <!-- MAIN LAYOUT -->
+
+    <main class="main">
+
+        <!-- 85% GAME AREA -->
+
+        <section class="game-area">
+
+            <iframe
+                id="gameFrame"
+                class="game-frame"
+                src="https://varunedugames.github.io/"
+                title="Educational Games"
+                allowfullscreen>
+            </iframe>
+
+            <div class="game-loading" id="gameLoading">
+                Loading Educational Games...
+            </div>
+
+        </section>
+
+
+        <!-- 15% SCOREBOARD -->
+
+        <aside class="scoreboard">
+
+            <div class="score-heading">
+                TEAM SCORES
+            </div>
+
+            <div class="teams-container" id="teamsContainer">
+            </div>
+
+            <!-- BOTTOM CONTROLS -->
+
+            <div class="bottom-controls">
+
+                <div class="action-buttons">
+
+                    <button
+                        class="add-team-btn"
+                        onclick="addTeam()">
+                        ADD
+                    </button>
+
+                    <button
+                        class="reset-btn"
+                        onclick="openResetModal()">
+                        RESET
+                    </button>
+
+                </div>
+
+                <div class="edit-instruction">
+                    Team Names are Editable
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
+
+<!-- CONFIRMATION MODAL -->
+
+<div class="modal-overlay" id="confirmModal">
+
+    <div class="modal">
+
+        <h2 id="modalTitle">Confirm Action</h2>
+
+        <p id="modalMessage">
+            Are you sure?
+        </p>
+
+        <div class="modal-buttons">
+
+            <button
+                class="cancel-btn"
+                onclick="closeModal()">
+                Cancel
+            </button>
+
+            <button
+                class="confirm-btn"
+                id="confirmButton"
+                onclick="executeConfirmedAction()">
+                Confirm
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =================================
+   CONFIGURATION
+================================= */
+
+const HOME_URL = "https://varunedugames.github.io/";
+
+const STORAGE_KEY = "classroomGamesScoreboard";
+
+let teams = [];
+
+let pendingAction = null;
+
+
+/* =================================
+   SAVE DATA
+================================= */
+
+function saveData() {
+
+    try {
+
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(teams)
+        );
+
+    } catch (error) {
+
+        alert("Unable to save scoreboard data. Check browser storage settings.");
+
+    }
+
+}
+
+
+/* =================================
+   LOAD DATA
+================================= */
+
+function loadData() {
+
+    try {
+
+        const savedData = localStorage.getItem(STORAGE_KEY);
+
+        if (savedData) {
+
+            const parsed = JSON.parse(savedData);
+
+            if (
+                Array.isArray(parsed) &&
+                parsed.length >= 4 &&
+                parsed.every(team =>
+                    team &&
+                    typeof team.name === "string" &&
+                    Number.isFinite(team.score)
+                )
+            ) {
+
+                teams = parsed.map((team, index) => ({
+
+                    id: Number.isInteger(team.id)
+                        ? team.id
+                        : index + 1,
+
+                    name: team.name,
+
+                    score: team.score
+
+                }));
+
+            } else {
+
+                createDefaultTeams();
+
+            }
+
+        } else {
+
+            createDefaultTeams();
+
+        }
+
+    } catch (error) {
+
+        createDefaultTeams();
+
+    }
+
+    renderTeams();
+
+}
+
+
+/* =================================
+   FOUR DEFAULT TEAMS
+================================= */
+
+function createDefaultTeams() {
+
+    teams = [];
+
+    for (let i = 1; i <= 4; i++) {
+
+        teams.push({
+
+            id: i,
+
+            name: `Team ${i}`,
+
+            score: 0
+
+        });
+
+    }
+
+    saveData();
+
+}
+
+
+/* =================================
+   BACK HOME
+================================= */
+
+function goHome() {
+
+    const frame = document.getElementById("gameFrame");
+
+    const loading = document.getElementById("gameLoading");
+
+    if (frame.src !== HOME_URL) {
+
+        loading.classList.remove("hidden");
+
+        frame.src = HOME_URL;
+
+    }
+
+}
+
+
+/* =================================
+   RENDER TEAMS
+================================= */
+
+function renderTeams() {
+
+    const container = document.getElementById("teamsContainer");
+
+    container.innerHTML = "";
+
+    container.classList.toggle(
+        "fit-six",
+        teams.length <= 6
+    );
+
+    teams.forEach(team => {
+
+        const card = document.createElement("div");
+
+        card.className = "team-card";
+
+
+        // TEAM TITLE ROW
+
+        const titleRow = document.createElement("div");
+
+        titleRow.className = "team-title-row";
+
+
+        // TEAM NAME
+
+        const name = document.createElement("div");
+
+        name.className = "team-name";
+
+        name.textContent = team.name;
+
+        name.title = "Click to edit team name";
+
+        name.tabIndex = 0;
+
+        name.setAttribute("role", "button");
+
+        name.onclick = () => startRename(team.id, name);
+
+        name.onkeydown = function(event) {
+
+            if (
+                event.key === "Enter" ||
+                event.key === " "
+            ) {
+
+                event.preventDefault();
+
+                startRename(team.id, name);
+
+            }
+
+        };
+
+
+        // DELETE BUTTON
+
+        const deleteBtn = document.createElement("button");
+
+        deleteBtn.className = "delete-team-btn";
+
+        deleteBtn.textContent = "×";
+
+        deleteBtn.title = `Delete ${team.name}`;
+
+        deleteBtn.setAttribute(
+            "aria-label",
+            `Delete ${team.name}`
+        );
+
+        deleteBtn.onclick = () => confirmDeleteTeam(team.id);
+
+
+        titleRow.appendChild(name);
+
+        titleRow.appendChild(deleteBtn);
+
+
+        // SCORE CONTROLS
+
+        const controls = document.createElement("div");
+
+        controls.className = "team-controls";
+
+
+        const minus = document.createElement("button");
+
+        minus.className = "score-btn minus";
+
+        minus.textContent = "-5";
+
+        minus.title = `Deduct 5 points from ${team.name}`;
+
+        minus.onclick = () => changeScore(team.id, -5);
+
+
+        const score = document.createElement("div");
+
+        score.className = "score-display";
+
+        score.textContent = team.score;
+
+
+        const plus = document.createElement("button");
+
+        plus.className = "score-btn plus";
+
+        plus.textContent = "+10";
+
+        plus.title = `Add 10 points to ${team.name}`;
+
+        plus.onclick = () => changeScore(team.id, 10);
+
+
+        controls.appendChild(minus);
+
+        controls.appendChild(score);
+
+        controls.appendChild(plus);
+
+
+        card.appendChild(titleRow);
+
+        card.appendChild(controls);
+
+        container.appendChild(card);
+
+    });
+
+}
+
+
+/* =================================
+   EDIT TEAM NAME
+================================= */
+
+function startRename(teamId, nameElement) {
+
+    const team = teams.find(t => t.id === teamId);
+
+    if (!team) return;
+
+    if (nameElement.tagName === "INPUT") return;
+
+
+    const input = document.createElement("input");
+
+    input.type = "text";
+
+    input.className = "team-name-input";
+
+    input.value = team.name;
+
+    input.maxLength = 40;
+
+    input.setAttribute("aria-label", "Edit team name");
+
+
+    nameElement.replaceWith(input);
+
+    input.focus();
+
+    input.select();
+
+
+    let finished = false;
+
+
+    function finishEdit(save) {
+
+        if (finished) return;
+
+        finished = true;
+
+        if (save) {
+
+            const newName = input.value.trim();
+
+            if (newName) {
+
+                team.name = newName;
+
+                saveData();
+
+            }
+
+        }
+
+        renderTeams();
+
+    }
+
+
+    input.addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter") {
+
+            event.preventDefault();
+
+            finishEdit(true);
+
+        }
+
+        if (event.key === "Escape") {
+
+            event.preventDefault();
+
+            finishEdit(false);
+
+        }
+
+    });
+
+
+    input.addEventListener("blur", function() {
+
+        finishEdit(true);
+
+    });
+
+}
+
+
+/* =================================
+   CHANGE SCORE
+================================= */
+
+function changeScore(teamId, points) {
+
+    const team = teams.find(t => t.id === teamId);
+
+    if (!team) return;
+
+    team.score += points;
+
+    saveData();
+
+    renderTeams();
+
+}
+
+
+/* =================================
+   ADD TEAM
+================================= */
+
+function addTeam() {
+
+    const nextId = teams.length
+        ? Math.max(...teams.map(t => t.id)) + 1
+        : 1;
+
+    teams.push({
+
+        id: nextId,
+
+        name: `Team ${nextId}`,
+
+        score: 0
+
+    });
+
+    saveData();
+
+    renderTeams();
+
+
+    if (teams.length > 6) {
+
+        const container = document.getElementById("teamsContainer");
+
+        container.scrollTop = container.scrollHeight;
+
+    }
+
+}
+
+
+/* =================================
+   DELETE TEAM
+================================= */
+
+function confirmDeleteTeam(teamId) {
+
+    const team = teams.find(t => t.id === teamId);
+
+    if (!team) return;
+
+    pendingAction = () => {
+
+        teams = teams.filter(t => t.id !== teamId);
+
+        saveData();
+
+        renderTeams();
+
+    };
+
+    document.getElementById("modalTitle").textContent =
+        "Delete Team?";
+
+    document.getElementById("modalMessage").textContent =
+        `Are you sure you want to delete ${team.name} and its score? This action cannot be undone.`;
+
+    document.getElementById("confirmButton").textContent =
+        "Yes, Delete";
+
+    openModal();
+
+}
+
+
+/* =================================
+   RESET SCORES
+================================= */
+
+function openResetModal() {
+
+    pendingAction = () => {
+
+        teams.forEach(team => {
+
+            team.score = 0;
+
+        });
+
+        saveData();
+
+        renderTeams();
+
+    };
+
+    document.getElementById("modalTitle").textContent =
+        "Reset All Scores?";
+
+    document.getElementById("modalMessage").textContent =
+        "Are you sure you want to reset all team scores to zero? Team names and team count will remain unchanged.";
+
+    document.getElementById("confirmButton").textContent =
+        "Yes, Reset";
+
+    openModal();
+
+}
+
+
+/* =================================
+   MODAL FUNCTIONS
+================================= */
+
+function openModal() {
+
+    document.getElementById("confirmModal")
+        .classList.add("active");
+
+}
+
+
+function closeModal() {
+
+    document.getElementById("confirmModal")
+        .classList.remove("active");
+
+    pendingAction = null;
+
+}
+
+
+function executeConfirmedAction() {
+
+    if (pendingAction) {
+
+        const action = pendingAction;
+
+        pendingAction = null;
+
+        action();
+
+    }
+
+    document.getElementById("confirmModal")
+        .classList.remove("active");
+
+}
+
+
+/* =================================
+   IFRAME LOADING
+================================= */
+
+const gameFrame = document.getElementById("gameFrame");
+
+gameFrame.addEventListener("load", function() {
+
+    document.getElementById("gameLoading")
+        .classList.add("hidden");
+
+});
+
+
+/* =================================
+   ESCAPE KEY
+================================= */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        closeModal();
+
+    }
+
+});
+
+
+/* =================================
+   INITIALISE
+================================= */
+
+loadData();
+
+</script>
+
+</body>
+</html>
